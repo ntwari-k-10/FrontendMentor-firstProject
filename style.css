@@ -1,0 +1,102 @@
+body{
+    width: 1440px;
+    margin:16px auto;
+    color: hsl(236, 13%, 42%);
+}
+header{
+    display:flex;
+    justify-content: space-between;
+    margin: 40px 0px;
+}
+header ul{
+    display:flex;
+    justify-content:flex-end;
+}
+header ul li{
+    list-style: none;
+    margin:5px 0px 5px 50px ;
+}
+header ul li:hover{
+    color:hsl(5, 85%, 63%);
+    cursor: pointer;
+}
+.body-container{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+    grid-template-areas: "box1 box1 box4" "box2 box3 box4" "box5 box6 box7";
+    margin-bottom: 10px;
+}
+.body-container img{
+    grid-area: box1;
+    width: 100%;
+}
+.body-container .first-outerheader{
+    font-weight: bolder;
+    font-size: 70px;
+    margin-top: 0px;
+    word-spacing: -1px;
+    color: black;
+    line-height: 0.9;
+    margin-right: 40px;
+    margin-bottom: 0px;
+}
+.about-paragraph{
+     font-size: larger;
+     word-spacing: 4px;
+     padding-left: 20px;
+     margin-bottom: 0px;
+}
+.readmore-btn{
+    background-color:  hsl(5, 85%, 63%);
+    color: hsl(240, 100%, 5%);
+    border: none;
+    font-size: medium;
+    text-transform: uppercase;
+    font-family: 'Inter',sans-serif;
+    padding: 16px 36px;
+    font-weight: 400;
+}
+.readmore-btn:hover{
+    background-color: hsl(240, 100%, 5%);
+    color:white;
+    cursor: pointer;
+}
+.body-container h1{
+    grid-area: box2;
+}
+.about-paragraph{
+    grid-area: box3;
+}
+.new-box{
+    grid-area:box4;
+    background-color: black;
+    padding-left: 20px;
+    color: hsl(233, 8%, 79%);
+}
+.new-box h1{
+    color: hsl(35, 77%, 62%);
+}
+.card-container{
+    display: flex;
+    gap: 12px;
+}
+.card-container img{
+    width: fit-content;
+    width: 140px;
+    height: 180px;
+}
+.card-container h2{
+    color:hsl(5, 85%, 63%);
+    font-size: 35px;
+    margin-top: 0px;
+    margin-bottom: 2px;
+}
+.card-container h3{
+    font-weight:800;
+    color: black;
+}
+.card-container h3:hover{
+    cursor:pointer;
+    color: hsl(5, 85%, 63%);
+}
